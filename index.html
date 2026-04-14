@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPSC Visual Notes Lab</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-grid"></div>
+
+    <header class="hero">
+        <p class="eyebrow">MPSC Study System</p>
+        <h1>Visual, Interactive, Exam-Focused Notes</h1>
+        <p class="subtitle">
+            Track high-yield topics, revise with mnemonics, and practice with question drills.
+            This is your working study board for MPSC preparation.
+        </p>
+        <div class="hero-stats" id="hero-stats"></div>
+    </header>
+
+    <main class="layout">
+        <section class="panel controls-panel">
+            <h2>Topic Navigator</h2>
+            <div class="controls">
+                <label for="search-input">Search topic</label>
+                <input id="search-input" type="text" placeholder="Ex: Shivaji, Polity, Geography">
+
+                <label for="subject-filter">Subject</label>
+                <select id="subject-filter">
+                    <option value="all">All Subjects</option>
+                </select>
+
+                <label for="priority-filter">Priority</label>
+                <select id="priority-filter">
+                    <option value="all">All Priorities</option>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="panel topics-panel">
+            <h2>High-Yield Topic Bank</h2>
+            <div id="topic-grid" class="topic-grid"></div>
+        </section>
+
+        <section class="panel detail-panel">
+            <div id="topic-detail"></div>
+        </section>
+
+        <section class="panel syllabus-panel">
+            <h2>Paste Your Syllabus</h2>
+            <p>
+                Paste your official syllabus points line by line. This will generate a quick roadmap,
+                and in the next step we will attach deep research, questions, mnemonics, and infographics.
+            </p>
+            <textarea id="syllabus-input" rows="8" placeholder="Example:
+Maharashtra History - Maratha Administration
+Indian Polity - Fundamental Rights
+Economy - Budget and Fiscal Policy"></textarea>
+            <button id="parse-syllabus-btn" class="btn">Generate Syllabus Outline</button>
+            <ul id="syllabus-preview" class="syllabus-preview"></ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>2026 MPSC Visual Notes Lab</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch"
+    ]
+  },
+  "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+  
+}
